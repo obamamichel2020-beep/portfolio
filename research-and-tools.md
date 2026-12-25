@@ -12,6 +12,10 @@ I worked on the concept and implementation of a durable development loop for AI 
 
 [Public repository](https://github.com/lio1988/autonomous-project-loop-kit-v1.0)
 
+## DÆNEZIS / GABRIEL — Independent R&D
+
+Independent exploratory mathematical and computational research with reproducible computational checks of specific cases. This is ongoing research, separate from the Adaptive GMR Optimizer. Unpublished technical details are intentionally withheld; no general proof, patent or production-readiness claim is made.
+
 ## Working method
 
 I separate design hypotheses, local experiments, reproducible tests and deployment evidence. Negative findings are treated as useful information rather than hidden behind claims of superiority.

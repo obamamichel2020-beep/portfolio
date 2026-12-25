@@ -10,6 +10,8 @@
 
 **Evidence:** [Source and README](https://github.com/lio1988/Socrates-AI).
 
+**Run the [interactive browser demonstration](https://socrates-ai-demo.obamamichel2020.chatgpt.site/):** The actual canonical Python demo runs locally in the browser with the original simulated provider. A browser check on 25 December completed the same seven phases, four simulated agents, fifteen moves and 42 of 42 fixture score slots; the fixture ratified. No live model calls or truth/quality claims.
+
 **Try the working offline demo:** Clone the public repository, install its dependencies, then run `python -m backend.dialogues.demo`. No live provider key is needed for this deterministic fixture.
 
 **Status:** Functional offline research system; additional live-provider and end-to-end evaluation validation pending.
