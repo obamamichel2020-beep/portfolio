@@ -7,8 +7,8 @@ A curated collection of independent projects. Related subsystems are grouped rat
 | AI reasoning | [Socrates AI / CED](socrates-ai.md) | Multi-agent governance and evaluation; public research repository |
 | AI tooling | [Autonomous Project Loop Kit](research-and-tools.md) | Agent continuation and validation; public prototype |
 | Machine learning | [Adaptive GMR Optimizer](research-and-tools.md) | Experimental optimizer; measured CPU comparison |
-| Education | Greek Citizenship Exam Prep | Study and practice application concept/prototype; learning flow and content design |
-| Browser games | [Super Inu: Star Invaders](star-invaders.md) | Verified Devnet test-network work, not Mainnet |
+| Education | [Greek Citizenship Exam Prep](citizenship-exam-prep.md) | [Live multilingual app](https://polite-axolotl-6b2f25.netlify.app/); deployed study and practice tests, sampled quiz verified |
+| Browser games | [Galaxy King Dog (GKD) / Super Inu: Star Invaders](star-invaders.md) | Verified Devnet test-network work, not Mainnet |
 | 3D development | [Neon District](neon-district.md) | Standalone interactive browser prototype |
 | Multiplayer | Fleet Duel | Earlier browser PvP prototype; current multi-device deployment not verified |
 | Game development | Super Inu Free Arcade / Robin Defender | Earlier development and presentation work, distinct from the current blockchain implementation |

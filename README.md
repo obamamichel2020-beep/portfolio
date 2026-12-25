@@ -10,8 +10,9 @@ I turn ideas into working prototypes using AI coding agents, clear technical req
 
 | Project | What I built or directed | Evidence / status |
 | --- | --- | --- |
+| **Greek Citizenship Exam Prep** | Multilingual study, practice tests, glossary and exam preparation | [Live demo](https://polite-axolotl-6b2f25.netlify.app/) · [Case study](citizenship-exam-prep.md) · deployed, sampled quiz verified |
 | **Socrates AI / CED** | Governed multi-agent reasoning and evaluation, with explicit quorum, evidence and missing-score handling | [Public source](https://github.com/lio1988/Socrates-AI) · [Case study](socrates-ai.md) · offline demo documented; live provider validation pending |
-| **Super Inu: Star Invaders** | Arcade gameplay, deterministic replay verification, leaderboard and Solana Devnet rewards | [Case study](star-invaders.md) · verified test-network work; not Mainnet |
+| **Galaxy King Dog (GKD) / Super Inu: Star Invaders** | Arcade gameplay, deterministic replay verification, leaderboard and Solana Devnet rewards | [Case study](star-invaders.md) · verified test-network work; not Mainnet |
 | **Neon District** | Three.js city, interactive character, movement, flight and camera controls | [Public source](https://github.com/lio1988/super-inu-neon-city) · [Case study](neon-district.md) · local interactive prototype |
 | **Adaptive GMR Optimizer** | Experimental optimizer for neural-network loss spikes | [Public source](https://github.com/lio1988/Adaptive-GMR-Optimizer) · [Case study](research-and-tools.md) · CPU benchmark, not a proven general improvement |
 | **Autonomous Project Loop Kit** | Durable agent task state, verification receipts and controlled continuation | [Public source](https://github.com/lio1988/autonomous-project-loop-kit-v1.0) · [Case study](research-and-tools.md) · prototype; more runtime validation needed |

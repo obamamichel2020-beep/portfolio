@@ -1,4 +1,6 @@
-# Super Inu: Star Invaders
+# Galaxy King Dog (GKD) / Super Inu: Star Invaders
+
+**Project identity:** Galaxy King Dog (GKD) is the broader project; Super Inu: Star Invaders is its arcade-game presentation. They are one project in this portfolio.
 
 **Problem:** A browser arcade game needs scoring that can be reproduced and rewards that can be checked rather than trusted solely to a client.
 
